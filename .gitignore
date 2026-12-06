@@ -18,9 +18,13 @@ __pycache__/
 *.swo
 *~
 
-# Streamlit
+# Streamlit & SQLite Audit DB
 .streamlit/
 *.db
+
+# Dataset & Archives (keep repo lightweight for GitHub)
+dataset/
+*.zip
 
 # OS
 .DS_Store
